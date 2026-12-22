@@ -18,3 +18,5 @@ These files are generated; don't edit them by hand. They are built by `tools/wor
 ## Aerial imagery
 
 `<world>/aerial/<I>_<J>.jpg` (a metre a pixel, 512 m a tile) and `<world>/overview.png` are aerial photography from the USDA's National Agriculture Imagery Program and the USGS, by way of the USGS National Map's imagery base map. Public domain.
+
+Map services and data available from U.S. Geological Survey, National Geospatial Program.
