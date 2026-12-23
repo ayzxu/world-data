@@ -14,6 +14,7 @@ These files are generated; don't edit them by hand. They are built by `tools/wor
 
 - Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the [Open Database License](https://opendatacommons.org/licenses/odbl/). The buildings, roads, land cover and places here are derived from it, and are offered under the same licence.
 - San Francisco's map is from [Overture Maps](https://overturemaps.org/): © OpenStreetMap contributors, Overture Maps Foundation, under the same licence.
+- San Francisco's shops (`z` on a building: their names, and where on the street they are) are from Overture Maps' places: data from Meta, Microsoft and others under [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/), Foursquare OS Places under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) (© Foursquare Labs, Inc.), and All the Places (CC0). They were picked over and their names tidied; only businesses open to the public are kept.
 - San Francisco's ground, and the heights of its buildings and trees, are measured from the USGS 3D Elevation Program's 1 m elevation and lidar (public domain).
 - Elevation from the [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) open dataset (sources include USGS 3DEP).
 - Ground and roof colours are derived from USDA NAIP and USGS orthoimagery (public domain), through The National Map. No imagery is included: each cell is one of 64 colours.
